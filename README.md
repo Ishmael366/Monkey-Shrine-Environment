@@ -2,10 +2,15 @@
 
 A shrine environment combining architectural forms, materials, and atmospheric lighting.
 
-## Build and run
+## Download and open locally
 
-Open `MonkeyShrineAssets/MonkeyShrineAssets.uproject` in the Unreal Engine version specified by that project. Build/package through Unreal Editor or its Automation Tool.
+1. Choose **Code → Download ZIP**, then extract the archive, or clone this repository.
+2. Install Unreal Engine **5.0**.
+3. Open **`UE5LightingProject/UE5LightingProject.uproject`**. Open **`Content/LightingExamples/Maps/ArchVizRoom.umap`** within that project and use Play to test the included scene.
+4. Use the editor’s Platforms/Package Project action to build for the target platform. For C++ modules, install the platform compiler and generate project files first.
 
-## Project files
+The download also contains a supplementary asset pack. The complete included lighting scenes are under `UE5LightingProject`; opening only the asset-pack descriptor will not load those scenes.
 
-The actual source files, configuration, and included assets are stored in this repository. Original documentation is retained under `docs/Source-README.md` when supplied. Original license and copyright notices remain with the source.
+## Verification scope
+
+The repository was checked for its editor descriptor/settings and saved scenes. A successful clean editor import, compilation, Play test, and packaged build have not been verified. Original documentation and required license/copyright notices are retained with the source.
